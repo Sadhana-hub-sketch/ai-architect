@@ -104,12 +104,7 @@ export default function SettingsPage() {
           </p>
         </div>
 
-        <div className="rounded-2xl border border-green-400/20 bg-green-400/10 px-5 py-4">
-          <p className="text-sm font-semibold text-green-300">
-            Frontend Storage
-          </p>
-          <p className="mt-1 text-sm text-slate-300">localStorage enabled</p>
-        </div>
+        
       </div>
 
       {/* Status Cards */}

@@ -194,7 +194,7 @@ export default function DashboardPage() {
 
             <div className="flex flex-wrap gap-3">
               <Link
-                href="/dashboard/ar-vr"
+                href="/dashboard/arvr-module"
                 className="rounded-2xl bg-cyan-400 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-300"
               >
                 Open AR/VR Module
@@ -234,7 +234,7 @@ export default function DashboardPage() {
                   {totalProjects}
                 </h2>
                 <p className="mt-2 text-sm text-emerald-300">
-                  From Analytics API
+                  From Analysis Summary
                 </p>
               </div>
 
@@ -451,7 +451,7 @@ export default function DashboardPage() {
               </div>
             </section>
 
-            <section className="mt-8 rounded-[2rem] border border-white/10 bg-white/[0.04] p-6 shadow-xl">
+           {/* <section className="mt-8 rounded-[2rem] border border-white/10 bg-white/[0.04] p-6 shadow-xl">
               <p className="text-xs font-semibold uppercase tracking-[0.25em] text-cyan-300">
                 Recent Activity
               </p>
@@ -486,7 +486,7 @@ export default function DashboardPage() {
               </div>
             </section>
 
-            <section className="mt-8 rounded-[2rem] border border-white/10 bg-white/[0.04] p-6 shadow-xl">
+             <section className="mt-8 rounded-[2rem] border border-white/10 bg-white/[0.04] p-6 shadow-xl">
               <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
                 <div>
                   <p className="text-xs font-semibold uppercase tracking-[0.25em] text-cyan-300">
@@ -514,7 +514,7 @@ export default function DashboardPage() {
                   </p>
                 </div>
               </div>
-            </section>
+            </section>*/}
           </>
         )}
       </div>

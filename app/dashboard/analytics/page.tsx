@@ -211,7 +211,7 @@ export default function AnalyticsPage() {
               {summary?.total_projects ?? projects.length}
             </h2>
             <p className="mt-3 text-xs text-slate-500">
-              Projects stored in backend
+              Projects stored 
             </p>
           </div>
 
@@ -253,9 +253,7 @@ export default function AnalyticsPage() {
                 Project Progress Overview
               </h2>
 
-              <p className="mt-2 text-sm text-slate-400">
-                Live project progress data loaded from FastAPI backend.
-              </p>
+              
             </div>
 
             {projects.length === 0 ? (

@@ -18,13 +18,13 @@ ArchiFlow AI solves this problem by providing a centralized platform where archi
 
 Architecture firms and design teams often struggle with:
 
-* Scattered project information
-* Manual tracking of client requirements
-* Difficulty in organizing floor plan details
-* Lack of centralized construction monitoring
-* Unstructured client feedback
-* Separate tools for documents, analytics, and visualization
-* Limited AI assistance in project workflow planning
+- Scattered project information
+- Manual tracking of client requirements
+- Difficulty in organizing floor plan details
+- Lack of centralized construction monitoring
+- Unstructured client feedback
+- Separate tools for documents, analytics, and visualization
+- Limited AI assistance in project workflow planning
 
 ArchiFlow AI addresses these issues by combining project management, AI assistance, 3D visualization, analytics, and backend database storage into a single full-stack web application.
 
@@ -34,16 +34,16 @@ ArchiFlow AI addresses these issues by combining project management, AI assistan
 
 The main objectives of ArchiFlow AI are:
 
-* To manage architecture projects in a structured way
-* To analyze and store client requirements
-* To manage 2D floor plan records
-* To support interior design workflow planning
-* To provide 3D visualization for project concepts
-* To monitor construction progress and site updates
-* To store and manage project documents
-* To collect and manage client feedback
-* To provide analytics for project performance
-* To integrate an AI chatbot for project-related assistance
+- To manage architecture projects in a structured way
+- To analyze and store client requirements
+- To manage 2D floor plan records
+- To support interior design workflow planning
+- To provide 3D visualization for project concepts
+- To monitor construction progress and site updates
+- To store and manage project documents
+- To collect and manage client feedback
+- To provide analytics for project performance
+- To integrate an AI chatbot for project-related assistance
 
 ---
 
@@ -95,33 +95,33 @@ The AI chatbot uses Groq AI to provide project-related assistance. Users can ask
 
 ### Frontend
 
-* Next.js
-* React
-* TypeScript
-* Tailwind CSS
-* Three.js
-* React Three Fiber
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Three.js
+- React Three Fiber
 
 ### Backend
 
-* FastAPI
-* Python
-* SQLAlchemy
-* SQLite
+- FastAPI
+- Python
+- SQLAlchemy
+- SQLite
 
 ### AI Integration
 
-* Groq API
+- Groq API
 
 ### Database
 
-* SQLite
+- PostgreSQL
 
 ### Development Tools
 
-* VS Code
-* Git
-* GitHub
+- VS Code
+- Git
+- GitHub
 
 ---
 
@@ -129,18 +129,18 @@ The AI chatbot uses Groq AI to provide project-related assistance. Users can ask
 
 The project includes the following main modules:
 
-* Dashboard
-* Projects
-* Clients and Feedback
-* Requirement Analyzer
-* 2D Floor Plan
-* Interior Design
-* 3D Visualization
-* Documents
-* AI Chatbot
-* Construction Monitoring
-* Analytics
-* Settings
+- Dashboard
+- Projects
+- Clients and Feedback
+- Requirement Analyzer
+- 2D Floor Plan
+- Interior Design
+- 3D Visualization
+- Documents
+- AI Chatbot
+- Construction Monitoring
+- Analytics
+- Settings
 
 ---
 
@@ -164,15 +164,15 @@ The project includes the following main modules:
 
 The backend is built using FastAPI and contains APIs for:
 
-* Projects
-* Requirement Analyzer
-* Interior Design
-* Construction Monitoring
-* Documents
-* Clients and Feedback
-* 2D Floor Plans
-* Analytics
-* AI Chatbot
+- Projects
+- Requirement Analyzer
+- Interior Design
+- Construction Monitoring
+- Documents
+- Clients and Feedback
+- 2D Floor Plans
+- Analytics
+- AI Chatbot
 
 ---
 
@@ -181,7 +181,7 @@ The backend is built using FastAPI and contains APIs for:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/GayatriVenkatesan/ai-architect.git
+git clone https://github.com/Sadhana-hub-sketch/ai-architect.git
 cd ai-architect
 ```
 
@@ -271,13 +271,11 @@ Do not share or upload the real API key publicly.
 
 ## Important Notes
 
-* The frontend and backend must run at the same time.
-* Frontend runs on `http://localhost:3000`.
-* Backend runs on `http://127.0.0.1:8000`.
-* The `.env` file is ignored using `.gitignore` for security.
-* SQLite is used as the local database for this MVP.
-
-
+- The frontend and backend must run at the same time.
+- Frontend runs on `http://localhost:3000`.
+- Backend runs on `http://127.0.0.1:8000`.
+- The `.env` file is ignored using `.gitignore` for security.
+- SQLite is used as the local database for this MVP.
 
 ---
 
@@ -285,16 +283,16 @@ Do not share or upload the real API key publicly.
 
 Possible future improvements include:
 
-* User authentication and role-based access
-* PostgreSQL database integration
-* Real-time collaboration
-* File upload support for documents
-* Advanced AI-based design recommendations
-* Improved 3D model generation
-* Deployment to cloud platforms
-* Project team management
-* Notification system
-* Advanced analytics and reporting
+- User authentication and role-based access
+- PostgreSQL database integration
+- Real-time collaboration
+- File upload support for documents
+- Advanced AI-based design recommendations
+- Improved 3D model generation
+- Deployment to cloud platforms
+- Project team management
+- Notification system
+- Advanced analytics and reporting
 
 ---
 

@@ -308,10 +308,7 @@ export default function ProjectsPage() {
             Project Management
           </h1>
 
-          <p className="mt-3 max-w-3xl text-base leading-7 text-slate-300">
-            Add, edit, update, and delete architecture projects. All changes are
-            saved in the FastAPI backend and SQLite database.
-          </p>
+          
         </div>
 
         {isEditing && (
@@ -350,7 +347,7 @@ export default function ProjectsPage() {
                 {projects.length}
               </h2>
               <p className="mt-2 text-sm text-slate-400">
-                Loaded from FastAPI
+                Loaded from analysis
               </p>
             </div>
 
@@ -390,11 +387,11 @@ export default function ProjectsPage() {
               {isEditing ? "Edit Project" : "Add New Project"}
             </h2>
 
-            <p className="mt-2 text-sm text-slate-400">
+            {/*<p className="mt-2 text-sm text-slate-400">
               {isEditing
                 ? "Update the selected project. The backend database will be updated."
                 : "Enter project details. The project will be saved in SQLite through FastAPI."}
-            </p>
+            </p>*/}
 
             <form
               onSubmit={handleAddOrUpdateProject}
@@ -652,10 +649,7 @@ export default function ProjectsPage() {
             <div className="mb-6">
               <h2 className="text-2xl font-bold text-white">All Projects</h2>
 
-              <p className="mt-2 text-sm text-slate-400">
-                Edit or delete projects from here. Changes are saved to the
-                backend database.
-              </p>
+              
             </div>
 
             {projects.length === 0 ? (

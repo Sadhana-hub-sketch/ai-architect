@@ -188,6 +188,13 @@ export async function createFloorPlan(floorPlanData: unknown) {
   });
 }
 
+export async function generateFloorPlan(description: string) {
+  return apiRequest("/floor-plans/generate", {
+    method: "POST",
+    body: JSON.stringify({ description }),
+  });
+}
+
 export async function updateFloorPlan(
   floorPlanId: number,
   floorPlanData: unknown

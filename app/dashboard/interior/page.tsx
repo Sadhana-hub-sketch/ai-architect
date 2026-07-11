@@ -242,10 +242,7 @@ export default function InteriorPage() {
             AI Interior Design Automation
           </h1>
 
-          <p className="mt-3 max-w-3xl text-base leading-7 text-slate-300">
-            Generate room-wise interior concepts and save them through FastAPI
-            and SQLite. Each design includes backend-generated AI suggestions.
-          </p>
+          
         </div>
 
         {isEditing && (
@@ -280,7 +277,7 @@ export default function InteriorPage() {
           <p className="mt-2 text-sm text-slate-400">
             {isEditing
               ? "Update the selected design. Changes will be saved in backend."
-              : "Enter customer preferences. Backend will generate AI interior suggestions."}
+              : "Enter customer preferences. AI will generate interior suggestions."}
           </p>
 
           <form onSubmit={handleGeneratePlan}>
@@ -492,11 +489,11 @@ export default function InteriorPage() {
       <div className="mt-8 rounded-3xl border border-white/10 bg-slate-900 p-6 shadow-2xl shadow-black/20">
         <div className="mb-6">
           <h2 className="text-2xl font-bold text-white">
-            Backend Generated Interior Suggestions
+            AI Generated Interior Suggestions
           </h2>
 
           <p className="mt-2 text-sm text-slate-400">
-            These suggestions come from the FastAPI interior design logic.
+            These suggestions come from the AI interior design logic.
           </p>
         </div>
 
@@ -559,9 +556,7 @@ export default function InteriorPage() {
             Saved Interior Designs
           </h2>
 
-          <p className="mt-2 text-sm text-slate-400">
-            These records are loaded from the backend database.
-          </p>
+          
         </div>
 
         {loading ? (

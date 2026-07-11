@@ -255,9 +255,7 @@ export default function ClientsPage() {
                 {editingId ? "Update Client Feedback" : "Add Client Feedback"}
               </h2>
 
-              <p className="mt-2 text-sm text-slate-400">
-                Save client feedback directly to the FastAPI backend.
-              </p>
+              
             </div>
 
             <div className="space-y-5">
@@ -398,9 +396,7 @@ export default function ClientsPage() {
                 Saved Client Feedback
               </h2>
 
-              <p className="mt-2 text-sm text-slate-400">
-                Feedback records loaded directly from your backend API.
-              </p>
+              
             </div>
 
             {loading ? (

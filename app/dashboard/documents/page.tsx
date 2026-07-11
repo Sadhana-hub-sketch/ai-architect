@@ -437,9 +437,7 @@ export default function DocumentsPage() {
           )}
         </select>
 
-        <p className="mt-2 text-xs text-slate-500">
-          Projects are loaded from the backend Projects API.
-        </p>
+        
       </div>
 
       <div className="mt-8 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
@@ -508,10 +506,7 @@ export default function DocumentsPage() {
           {isEditing ? "Edit Document" : "Add Project Document"}
         </h2>
 
-        <p className="mt-2 text-sm text-slate-400">
-          This stores document details in FastAPI + SQLite. For now, actual file
-          upload is simulated by saving the file name.
-        </p>
+        
 
         <form
           onSubmit={handleSaveDocument}

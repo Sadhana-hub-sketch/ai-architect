@@ -324,7 +324,7 @@ export default function ConstructionPage() {
           <p className="mt-2 text-sm text-slate-400">
             {isEditing
               ? "Update the selected site report. Changes will be saved in backend."
-              : "Enter current site details. The update will be saved through FastAPI and SQLite."}
+              : "Enter current site details. The update will be saved."}
           </p>
 
           <form onSubmit={handleSaveConstructionUpdate}>
@@ -612,13 +612,10 @@ export default function ConstructionPage() {
       <div className="mt-8 rounded-3xl border border-white/10 bg-slate-900 p-6 shadow-2xl shadow-black/20">
         <div className="mb-6">
           <h2 className="text-2xl font-bold text-white">
-            Backend Generated Site Intelligence
+            AI Generated Site Intelligence
           </h2>
 
-          <p className="mt-2 text-sm text-slate-400">
-            This risk summary comes from the FastAPI construction monitoring
-            logic.
-          </p>
+          
         </div>
 
         {!latestUpdate ? (
@@ -658,9 +655,7 @@ export default function ConstructionPage() {
             Saved Construction Updates
           </h2>
 
-          <p className="mt-2 text-sm text-slate-400">
-            These records are loaded from the backend database.
-          </p>
+          
         </div>
 
         {loading ? (

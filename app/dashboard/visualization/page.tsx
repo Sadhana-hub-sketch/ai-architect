@@ -460,7 +460,7 @@ export default function VisualizationPage() {
         </h1>
 
         <p className="mt-3 max-w-4xl text-slate-400">
-          Select a backend project and inspect a real interactive 3D
+          Select a project and inspect a real interactive 3D
           architecture model with rotate, zoom, and pan controls.
         </p>
       </header>
@@ -528,10 +528,7 @@ export default function VisualizationPage() {
                   Interactive 3D Model Viewer
                 </h2>
 
-                <p className="mt-2 text-slate-400">
-                  Rotate, zoom, and inspect a real frontend Three.js building
-                  model.
-                </p>
+                
               </div>
 
               <div
@@ -599,10 +596,7 @@ export default function VisualizationPage() {
             <section className="rounded-3xl border border-white/10 bg-white/[0.03] p-7">
               <h2 className="text-2xl font-bold">Project Details</h2>
 
-              <p className="mt-2 text-sm leading-6 text-slate-400">
-                Selected project information loaded from FastAPI backend and
-                SQLite database.
-              </p>
+              
 
               <div className="mt-6 space-y-5">
                 <div className="rounded-2xl border border-white/10 bg-slate-950 p-5">
@@ -663,7 +657,7 @@ export default function VisualizationPage() {
               </div>
             </section>
 
-            <section className="rounded-3xl border border-white/10 bg-white/[0.03] p-7">
+            {/*<section className="rounded-3xl border border-white/10 bg-white/[0.03] p-7">
               <h2 className="text-xl font-bold">3D Viewer Notes</h2>
 
               <ul className="mt-4 space-y-3 text-sm leading-6 text-slate-300">
@@ -673,7 +667,7 @@ export default function VisualizationPage() {
                 <li>• Connected to backend project data</li>
                 <li>• Future scope: upload real GLB/GLTF architecture models</li>
               </ul>
-            </section>
+            </section>*/}
           </aside>
         </div>
       )}
